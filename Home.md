@@ -1,1 +1,1 @@
-Welcome to the CbzMage wiki!
+* W[How to move Kdl content folder.](https://github.com/ToofDerling/CbzMage/wiki/How-to-move-Kdl-content-folder.)
