@@ -42,7 +42,7 @@ CbzMage 0.17
 56504 pages converted in 00:28:57 (0,03 sec/page)   1737
 56504 pages converted in 00:28:16 (0,03 sec/page)   1696
 Average:                                            1722.6
-Faster: 69.2&
+Faster: 69.2%
 
 CbzDir: HDD
 CompressionLevel: Fastest
