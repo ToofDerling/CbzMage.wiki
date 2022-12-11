@@ -30,20 +30,20 @@ Faster: 22.2%`
 
 CbzDir: SSD
 CompressionLevel: NoCompression
-v0.14
-56504 pages converted in 00:20:52 (0,02 sec/page)   1252
-56504 pages converted in 00:20:45 (0,02 sec/page)   1245
-56504 pages converted in 00:20:54 (0,02 sec/page)   1254
-56504 pages converted in 00:20:39 (0,02 sec/page)   1239
-56504 pages converted in 00:20:37 (0,02 sec/page)   1237
-Average:										    1245.4
-v0.17
-56504 pages converted in 00:19:21 (0,02 sec/page)   1161
-56504 pages converted in 00:19:24 (0,02 sec/page)   1164   
-56504 pages converted in 00:19:28 (0,02 sec/page)   1168   
+CbzMage: 0.14
+56504 pages converted in 00:20:52 (0,02 sec/page)   1252  
+56504 pages converted in 00:20:45 (0,02 sec/page)   1245  
+56504 pages converted in 00:20:54 (0,02 sec/page)   1254  
+56504 pages converted in 00:20:39 (0,02 sec/page)   1239  
+56504 pages converted in 00:20:37 (0,02 sec/page)   1237  
+Average:					    1245.4  
+CbzMage: 0.17  
+56504 pages converted in 00:19:21 (0,02 sec/page)   1161  
+56504 pages converted in 00:19:24 (0,02 sec/page)   1164  
+56504 pages converted in 00:19:28 (0,02 sec/page)   1168  
 56504 pages converted in 00:19:40 (0,02 sec/page)   1180  
-56504 pages converted in 00:19:28 (0,02 sec/page)   1168   
-Average:							                1168.2
+56504 pages converted in 00:19:28 (0,02 sec/page)   1168    
+Average:					    1168.2  
 Faster: 6.4%
 
 CbzDir: HDD
