@@ -6,7 +6,7 @@ In both cases CbzMage was configured to have the title files on the system SSD a
 
 The tests differs in where the cbz files were created (the SSD or the HDD) or which cbz compression were used (Fastest or NoCompression). The size difference between Fastest and NoCompression for the tested books is 1.9 % (51.7 vs 52.7 GB)
 
-**Machine 1:**
+**Machine 2:**
 
 <pre>
 CbzDir: SSD  
