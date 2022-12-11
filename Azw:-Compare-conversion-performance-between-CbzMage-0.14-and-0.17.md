@@ -6,10 +6,83 @@ In both cases CbzMage was configured to have the title files on the system SSD a
 
 The tests differs in where the cbz files were created (the SSD or the HDD) or which cbz compression were used (Fastest or NoCompression). The size difference between Fastest and NoCompression for the tested books is 1.9 % (51.7 vs 52.7 GB)
 
+**Machine 1:**
+
+<pre>CbzDir: SSD
+CompressionLevel: Fastest
+CbzMage 0.14
+56504 pages converted in 00:46:23 (0,05 sec/page)   2783
+56504 pages converted in 00:46:54 (0,05 sec/page)   2814
+56504 pages converted in 00:45:16 (0,05 sec/page)   2716    
+56504 pages converted in 00:44:58 (0,05 sec/page)   2698    
+56504 pages converted in 00:44:27 (0,05 sec/page)   2667    
+Average:                                          	2726.4
+CbzMage 0.17
+56504 pages converted in 00:30:46 (0,03 sec/page)   1846
+56504 pages converted in 00:29:45 (0,03 sec/page)   1785
+56504 pages converted in 00:30:08 (0,03 sec/page)   1808
+56504 pages converted in 00:30:14 (0,03 sec/page)   1814
+56504 pages converted in 00:30:46 (0,03 sec/page)   1846
+Average:                                         	1819.8
+Faster: 39.9%
+
+CbzDir: SSD
+CompressionLevel: NoCompression
+CbzMage 0.14
+56504 pages converted in 00:59:03 (0,06 sec/page)   3543
+56504 pages converted in 00:58:07 (0,06 sec/page)   3487
+56504 pages converted in 00:58:51 (0,06 sec/page)   3531    
+56504 pages converted in 01:02:06 (0,07 sec/page)   3726
+56504 pages converted in 00:57:30 (0,06 sec/page)   3450
+Average:                                            3547.4
+CbzMage 0.17
+56504 pages converted in 00:28:46 (0,03 sec/page)   1726
+56504 pages converted in 00:29:12 (0,03 sec/page)   1752
+56504 pages converted in 00:28:42 (0,03 sec/page)   1722  
+56504 pages converted in 00:28:57 (0,03 sec/page)   1737
+56504 pages converted in 00:28:16 (0,03 sec/page)   1696
+Average:                                            1722.6
+Faster: 69.2&
+
+CbzDir: HDD
+CompressionLevel: Fastest
+CbzMage 0.14
+56504 pages converted in 01:05:06 (0,07 sec/page)   3906
+56504 pages converted in 00:56:14 (0,06 sec/page)   3374    
+56504 pages converted in 00:56:28 (0,06 sec/page)   3388
+56504 pages converted in 00:59:40 (0,06 sec/page)   3580    
+56504 pages converted in 00:55:16 (0,06 sec/page)   3316
+Average:                                            3512.8
+CbzMage 0.17
+56504 pages converted in 00:46:35 (0,05 sec/page)   2795
+56504 pages converted in 00:47:31 (0,05 sec/page)   2851    
+56504 pages converted in 00:47:21 (0,05 sec/page)   2841    
+56504 pages converted in 00:47:32 (0,05 sec/page)   2852
+56504 pages converted in 00:46:51 (0,05 sec/page)   2811    
+Average:                                            2830
+Faster: 21.5%
+
+CbzDir: HDD
+CompressionLevel: NoCompression
+CbzMage 0.14
+56504 pages converted in 01:00:39 (0,06 sec/page)   3639
+56504 pages converted in 01:00:22 (0,06 sec/page)   3622
+56504 pages converted in 01:01:36 (0,07 sec/page)   3699
+56504 pages converted in 01:02:02 (0,07 sec/page)   3722
+56504 pages converted in 01:01:34 (0,07 sec/page)   3694
+Average:                                            3675.2
+v0.17
+56504 pages converted in 00:44:58 (0,05 sec/page)   2698
+56504 pages converted in 00:45:08 (0,05 sec/page)   2708
+56504 pages converted in 00:45:08 (0,05 sec/page)   2708
+56504 pages converted in 00:44:59 (0,05 sec/page)   2699
+56504 pages converted in 00:44:32 (0,05 sec/page)   2672    
+Average:                                            2697                                            
+Faster: 30.7%</pre>
+
 **Machine 2:**
 
-<pre>
-CbzDir: SSD  
+<pre>CbzDir: SSD  
 CompressionLevel: Fastest  
 CbzMage 0.14  
 56504 pages converted in 00:24:36 (0,03 sec/page)   1476   
@@ -79,5 +152,4 @@ CbzMage 0.17
 56504 pages converted in 00:30:50 (0,03 sec/page)   1850 
 56504 pages converted in 00:29:23 (0,03 sec/page)   1763  
 Average:                                            1812.8
-Faster: -2.2%`
-</pre>
+Faster: -2.2%</pre>
