@@ -1,4 +1,4 @@
-The data is 260 books from on publisher. Mostly collections from 100 pages and up, but also a few singles. 
+The data is 260 books from one publisher. Mostly collections from 100 pages and up, but also a few singles. 
 
 The comparison was run on two different 8 core machines (one with hyper-threading, one without). 
 
