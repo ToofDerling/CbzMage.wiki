@@ -80,4 +80,4 @@ v0.17
 56504 pages converted in 00:30:50 (0,03 sec/page)   1850 
 56504 pages converted in 00:29:23 (0,03 sec/page)   1763  
 Average:							                1812.8
-Faster: -2.2%
+Faster: -2.2%`
