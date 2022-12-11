@@ -13,12 +13,12 @@ Iske!
 CbzDir: SSD  
 CompressionLevel: Fastest  
 v0.14  
-56504 pages converted in 00:24:36 (0,03 sec/page)   1476  
-56504 pages converted in 00:24:50 (0,03 sec/page)   1490
-56504 pages converted in 00:24:21 (0,03 sec/page)   1461
-56504 pages converted in 00:24:28 (0,03 sec/page)   1468
-56504 pages converted in 00:24:51 (0,03 sec/page)   1491
-Average:							                1477.2
+* 56504 pages converted in 00:24:36 (0,03 sec/page)   1476  
+* 56504 pages converted in 00:24:50 (0,03 sec/page)   1490
+* 56504 pages converted in 00:24:21 (0,03 sec/page)   1461
+* 56504 pages converted in 00:24:28 (0,03 sec/page)   1468
+* 56504 pages converted in 00:24:51 (0,03 sec/page)   1491
+* Average:							                1477.2
 v0.17
 56504 pages converted in 00:20:01 (0,02 sec/page)   1201
 56504 pages converted in 00:19:30 (0,02 sec/page)   1170   
