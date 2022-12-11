@@ -8,8 +8,8 @@ The tests differs in where the cbz files were created (the SSD or the HDD) or wh
 
 The raw numbers are below, here's the summary: speed increases from 6 to 69 % (and one case of -2 %).  
 **CbzMage 0.17 is on average 40 % faster than 0.14.**
-  
 
+***
 
 Machine 1:
 <pre>CbzDir: SSD
