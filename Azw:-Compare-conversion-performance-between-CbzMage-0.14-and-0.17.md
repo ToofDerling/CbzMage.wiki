@@ -8,7 +8,7 @@ The tests differs in where the cbz files were created (the SSD or the HDD) or wh
 
 **Machine 1:**
 
-`CbzDir: SSD  
+CbzDir: SSD  
 CompressionLevel: Fastest  
 CbzMage: 0.14  
 56504 pages converted in 00:24:36 (0,03 sec/page)   1476   
@@ -24,7 +24,7 @@ CbzMage: 0.17
 56504 pages converted in 00:19:36 (0,02 sec/page)   1176  
 56504 pages converted in 00:19:44 (0,02 sec/page)   1184  
 Average:                                            1181.8  
-Faster: 22.2%`
+Faster: 22.2%
 
 CbzDir: SSD
 CompressionLevel: NoCompression
