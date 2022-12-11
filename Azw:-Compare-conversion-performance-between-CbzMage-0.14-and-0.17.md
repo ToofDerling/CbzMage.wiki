@@ -10,7 +10,7 @@ Machine 1:
 
 Iske!
 
-`CbzDir: SSD
+CbzDir: SSD
 CompressionLevel: Fastest
 v0.14
 56504 pages converted in 00:24:36 (0,03 sec/page)   1476
