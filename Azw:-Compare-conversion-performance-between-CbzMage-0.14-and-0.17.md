@@ -16,14 +16,14 @@ CbzMage 0.14
 56504 pages converted in 00:45:16 (0,05 sec/page)   2716    
 56504 pages converted in 00:44:58 (0,05 sec/page)   2698    
 56504 pages converted in 00:44:27 (0,05 sec/page)   2667    
-Average:                                          	2726.4
+Average:                                            2726.4
 CbzMage 0.17
 56504 pages converted in 00:30:46 (0,03 sec/page)   1846
 56504 pages converted in 00:29:45 (0,03 sec/page)   1785
 56504 pages converted in 00:30:08 (0,03 sec/page)   1808
 56504 pages converted in 00:30:14 (0,03 sec/page)   1814
 56504 pages converted in 00:30:46 (0,03 sec/page)   1846
-Average:                                         	1819.8
+Average:                                            1819.8
 Faster: 39.9%
 
 CbzDir: SSD
