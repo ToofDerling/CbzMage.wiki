@@ -10,8 +10,7 @@ The raw numbers are below, here's the summary: speed increases from 6 to 69 % (a
 **CbzMage 0.17 is on average 40 % faster than 0.14.**
 
 
-**Machine 1:**
-
+Machine 1:
 <pre>CbzDir: SSD
 CompressionLevel: Fastest
 CbzMage 0.14
@@ -84,8 +83,7 @@ v0.17
 Average:                                            2697                                            
 Faster: 30.7%</pre>
 
-**Machine 2:**
-
+Machine 2:
 <pre>CbzDir: SSD  
 CompressionLevel: Fastest  
 CbzMage 0.14  
