@@ -4,4 +4,4 @@ Kdl keeps track of which books are downloaded in a file called book_asset.db in 
 
 Close Kdl and move **everything** from the old content folder into the new. **Including overwriting the newly created book_asset.db with the old one**. 
 
-When you open Kdl again it will start checking your library and after a minute or two all your downloaded books are recognized again.   
+When you open Kdl again it will start checking your library and after a minute or two all of your downloaded books are recognized again.   
